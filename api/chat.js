@@ -8,7 +8,7 @@ Never pretend to have performed actions you did not perform.
 
 const PROVIDERS = {
   groq: {
-    key: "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",
+    key: "GROQ_API_KEY",
     model: process.env.GROQ_MODEL || "llama-3.3-70b-versatile",
     url: "https://api.groq.com/openai/v1/chat/completions"
   },
